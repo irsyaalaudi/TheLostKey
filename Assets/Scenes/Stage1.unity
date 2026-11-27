@@ -424,7 +424,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e4951294fbd1d64a9428bedbbbf610a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyController
-  gameManager: {fileID: 395918993}
   doorController: {fileID: 1056755941}
 --- !u!61 &59074457
 BoxCollider2D:
@@ -541,7 +540,7 @@ Transform:
   m_GameObject: {fileID: 59074455}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2, y: 0, z: 0}
+  m_LocalPosition: {x: -2, y: 4.06, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1130,7 +1129,6 @@ MonoBehaviour:
   playerRb: {fileID: 2051659059}
   gameUIManager: {fileID: 395918996}
   levelManager: {fileID: 395918995}
-  maxHealth: 3
 --- !u!4 &395918994
 Transform:
   m_ObjectHideFlags: 0
@@ -1179,14 +1177,8 @@ MonoBehaviour:
   levelManager: {fileID: 395918995}
   gameOverPanel: {fileID: 399993034}
   winPanel: {fileID: 1330310093}
-  pausePanel: {fileID: 1775241239}
-  hudPanel: {fileID: 677741849}
-  healthText: {fileID: 965546687}
-  gameplayTimeText: {fileID: 235133781}
-  keyCountText: {fileID: 377724106}
   winTimeText: {fileID: 861197969}
   gameOverTimeText: {fileID: 1545834255}
-  pauseTimeText: {fileID: 897723112}
 --- !u!1 &399993034
 GameObject:
   m_ObjectHideFlags: 0
@@ -1506,7 +1498,7 @@ Transform:
   m_GameObject: {fileID: 415323439}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3, y: 0, z: 0}
+  m_LocalPosition: {x: 3, y: 1.97, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2606,7 +2598,7 @@ Transform:
   m_GameObject: {fileID: 1273347103}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 1.56, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4444,7 +4436,7 @@ Transform:
   m_GameObject: {fileID: 2051659056}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 2.56, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4463,7 +4455,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollision
   gameManager: {fileID: 395918993}
-  damageCooldown: 1
 --- !u!1 &2061352588
 GameObject:
   m_ObjectHideFlags: 0
