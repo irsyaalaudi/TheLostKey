@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 6d6e8b6c88d9a4060863ae6e8fda410a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1953031744771552708
+    second: atlas_204_0
+  - first:
+      213: -771301131654184293
+    second: atlas_204_1
+  - first:
+      213: -6290193730880074579
+    second: atlas_204_2
+  - first:
+      213: 2841729459060563232
+    second: atlas_204_3
+  - first:
+      213: -2814853817636958698
+    second: atlas_204_4
+  - first:
+      213: -1075448895932509274
+    second: atlas_204_5
+  - first:
+      213: -562931273053770226
+    second: atlas_204_6
+  - first:
+      213: 6577814229816313301
+    second: atlas_204_7
+  - first:
+      213: -2806526093577724839
+    second: atlas_204_8
+  - first:
+      213: -2431936310865285532
+    second: atlas_204_9
+  - first:
+      213: -6610557694846907643
+    second: atlas_204_10
+  - first:
+      213: 2060553229838267202
+    second: atlas_204_11
+  - first:
+      213: 157994296440209947
+    second: atlas_204_12
+  - first:
+      213: -8259801585728197907
+    second: atlas_204_13
+  - first:
+      213: 5351026905143754883
+    second: atlas_204_14
+  - first:
+      213: 8085362317918512092
+    second: atlas_204_15
+  - first:
+      213: -7634869565487825998
+    second: atlas_204_16
+  - first:
+      213: 1919603485144445693
+    second: atlas_204_17
+  - first:
+      213: -8955963264743146115
+    second: atlas_204_18
+  - first:
+      213: -2662936159241242977
+    second: atlas_204_19
+  - first:
+      213: 8696408156167834341
+    second: atlas_204_20
+  - first:
+      213: 2084099579924822944
+    second: atlas_204_21
+  - first:
+      213: 7459213105642005989
+    second: atlas_204_22
+  - first:
+      213: 3050839022208655646
+    second: atlas_204_23
+  - first:
+      213: 7819428674098149535
+    second: atlas_204_24
+  - first:
+      213: 1720411250227009267
+    second: atlas_204_25
+  - first:
+      213: -2652094655554435770
+    second: atlas_204_26
+  - first:
+      213: 1156555305798222669
+    second: atlas_204_27
+  - first:
+      213: 509706843983412749
+    second: atlas_204_28
+  - first:
+      213: 9013841339469101108
+    second: atlas_204_29
+  - first:
+      213: -4474988155739487735
+    second: atlas_204_30
+  - first:
+      213: -7028053131477645712
+    second: atlas_204_31
+  - first:
+      213: -2590347723796686638
+    second: atlas_204_32
+  - first:
+      213: 2315597343718575220
+    second: atlas_204_33
+  - first:
+      213: 7906120287411873764
+    second: atlas_204_34
+  - first:
+      213: 3201574961894133437
+    second: atlas_204_35
+  - first:
+      213: 7663785867703948382
+    second: atlas_204_36
+  - first:
+      213: -1603732406234642980
+    second: atlas_204_37
+  - first:
+      213: -5931473479695748635
+    second: atlas_204_38
+  - first:
+      213: -8712084023729010121
+    second: atlas_204_39
+  - first:
+      213: 1166156157180812691
+    second: atlas_204_40
+  - first:
+      213: -2151016424084356762
+    second: atlas_204_41
+  - first:
+      213: 8147618605479913874
+    second: atlas_204_42
+  - first:
+      213: 5189861166599990657
+    second: atlas_204_43
+  - first:
+      213: -8197080318600874505
+    second: atlas_204_44
+  - first:
+      213: 3877054180970804941
+    second: atlas_204_45
+  - first:
+      213: -6094102415543883522
+    second: atlas_204_46
+  - first:
+      213: -969698389386222373
+    second: atlas_204_47
+  - first:
+      213: 647132066363475578
+    second: atlas_204_48
+  - first:
+      213: 557022684311957186
+    second: atlas_204_49
+  - first:
+      213: -3132968763282847479
+    second: atlas_204_50
+  - first:
+      213: 5294329302388112973
+    second: atlas_204_51
+  - first:
+      213: -6579088112701407512
+    second: atlas_204_52
+  - first:
+      213: -9055423358001725007
+    second: atlas_204_53
+  - first:
+      213: 306348737540470556
+    second: atlas_204_54
+  - first:
+      213: -5743504649821018651
+    second: atlas_204_55
+  - first:
+      213: 6635005352042438443
+    second: atlas_204_56
+  - first:
+      213: 2703785964608036424
+    second: atlas_204_57
+  - first:
+      213: -3205931818349282782
+    second: atlas_204_58
+  - first:
+      213: 6460945542904451350
+    second: atlas_204_59
+  - first:
+      213: 8814516575710001910
+    second: atlas_204_60
+  - first:
+      213: 946043964575902213
+    second: atlas_204_61
+  - first:
+      213: 2757180520550928996
+    second: atlas_204_62
+  - first:
+      213: -1686608719860700756
+    second: atlas_204_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: atlas_204_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1454
+        width: 67
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c57b2636009a1b10800000000000000
+      internalID: 1953031744771552708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1452
+        width: 80
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9245e015b9cb45f0800000000000000
+      internalID: -771301131654184293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_2
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1452
+        width: 77
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac018ee02eb4b8a0800000000000000
+      internalID: -6290193730880074579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1452
+        width: 82
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d511b03e9df6720800000000000000
+      internalID: 2841729459060563232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_4
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1456
+        width: 72
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ec819dd51afe8d0800000000000000
+      internalID: -2814853817636958698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_5
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1452
+        width: 80
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a35bd75dec3311f0800000000000000
+      internalID: -1075448895932509274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_6
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1451
+        width: 76
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0eebac5df01038f0800000000000000
+      internalID: -562931273053770226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_7
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1452
+        width: 80
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d506b6f037194b50800000000000000
+      internalID: 6577814229816313301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_8
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1260
+        width: 67
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c5f6333673d09d0800000000000000
+      internalID: -2806526093577724839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_9
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1263
+        width: 67
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e208a6fc6004ed0800000000000000
+      internalID: -2431936310865285532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_10
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1264
+        width: 67
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bcc6ffcc49244a0800000000000000
+      internalID: -6610557694846907643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_11
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1269
+        width: 68
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2433b49ce3e889c10800000000000000
+      internalID: 2060553229838267202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_12
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1257
+        width: 68
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b124bdbb9fe413200800000000000000
+      internalID: 157994296440209947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_13
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1251
+        width: 67
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea6677583a4f5d80800000000000000
+      internalID: -8259801585728197907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_14
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1251
+        width: 66
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380c6a88e9aa24a40800000000000000
+      internalID: 5351026905143754883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_15
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 1256
+        width: 80
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3acd7a03af43070800000000000000
+      internalID: 8085362317918512092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1055
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb38aad49e7b0690800000000000000
+      internalID: -7634869565487825998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1058
+        width: 76
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2f2a1033dc3aa10800000000000000
+      internalID: 1919603485144445693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_18
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1061
+        width: 79
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d79878cd606b380800000000000000
+      internalID: -8955963264743146115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1052
+        width: 88
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96f1e80ca95b0bd0800000000000000
+      internalID: -2662936159241242977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_20
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1049
+        width: 95
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea813a7429dfa870800000000000000
+      internalID: 8696408156167834341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_21
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1045
+        width: 95
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abb5f1a6853cec10800000000000000
+      internalID: 2084099579924822944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_22
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1054
+        width: 77
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5eab98cc2748760800000000000000
+      internalID: 7459213105642005989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_23
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 1053
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11a5a93de1c65a20800000000000000
+      internalID: 3050839022208655646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_24
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 848
+        width: 91
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98bf1233f0348c60800000000000000
+      internalID: 7819428674098149535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_25
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 851
+        width: 83
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6dd5dbae020e710800000000000000
+      internalID: 1720411250227009267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_26
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 848
+        width: 68
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64547f056fdd13bd0800000000000000
+      internalID: -2652094655554435770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_27
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 850
+        width: 65
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4342354ce8ec0010800000000000000
+      internalID: 1156555305798222669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_28
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 850
+        width: 70
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e773f8ca7d21700800000000000000
+      internalID: 509706843983412749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_29
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 850
+        width: 82
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43879ccd0f8971d70800000000000000
+      internalID: 9013841339469101108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_30
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 848
+        width: 90
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902411b5bf5a5e1c0800000000000000
+      internalID: -4474988155739487735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_31
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 844
+        width: 94
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07604b3c9e6577e90800000000000000
+      internalID: -7028053131477645712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_32
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 642
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d85b5e287c3d0cd0800000000000000
+      internalID: -2590347723796686638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_33
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 646
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c0f2bf387a22020800000000000000
+      internalID: 2315597343718575220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_34
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 654
+        width: 80
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7a1b2538e28bd60800000000000000
+      internalID: 7906120287411873764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_35
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 651
+        width: 81
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe0c7517774e6c20800000000000000
+      internalID: 3201574961894133437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_36
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 652
+        width: 72
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54172764ac3b5a60800000000000000
+      internalID: 7663785867703948382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_37
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 648
+        width: 73
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd50a9b9fd56eb9e0800000000000000
+      internalID: -1603732406234642980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_38
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 645
+        width: 75
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1b518eb4c2fada0800000000000000
+      internalID: -5931473479695748635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_39
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 645
+        width: 78
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ac6403db5781780800000000000000
+      internalID: -8712084023729010121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_40
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 444
+        width: 79
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d956da8d40f2010800000000000000
+      internalID: 1166156157180812691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_41
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 450
+        width: 79
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661cb6875fd0622e0800000000000000
+      internalID: -2151016424084356762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_42
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 446
+        width: 77
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2996ef824f7221170800000000000000
+      internalID: 8147618605479913874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_43
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 442
+        width: 80
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d69c4eb37160840800000000000000
+      internalID: 5189861166599990657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_44
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 439
+        width: 89
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5f27651ee1e3e80800000000000000
+      internalID: -8197080318600874505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_45
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 435
+        width: 96
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc635bf6c301ec530800000000000000
+      internalID: 3877054180970804941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_46
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 435
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef828a814266d6ba0800000000000000
+      internalID: -6094102415543883522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_47
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 438
+        width: 84
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4ad59d370fa82f0800000000000000
+      internalID: -969698389386222373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_48
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 239
+        width: 76
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a760c5a8f231bf800800000000000000
+      internalID: 647132066363475578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_49
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 242
+        width: 71
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceaf3e1e21fab700800000000000000
+      internalID: 557022684311957186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_50
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 237
+        width: 76
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909812c42857584d0800000000000000
+      internalID: -3132968763282847479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_51
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 236
+        width: 85
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ef8c0337c397940800000000000000
+      internalID: 5294329302388112973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_52
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 236
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eeff60183262b4a0800000000000000
+      internalID: -6579088112701407512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_53
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 239
+        width: 85
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1488ffe6ca45280800000000000000
+      internalID: -9055423358001725007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_54
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 239
+        width: 77
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c173d7ebd8e504400800000000000000
+      internalID: 306348737540470556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_55
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 239
+        width: 67
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e52d9d83f8fa40b0800000000000000
+      internalID: -5743504649821018651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_56
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 33
+        width: 75
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f1e43c636441c50800000000000000
+      internalID: 6635005352042438443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_57
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 32
+        width: 80
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e16217207c58520800000000000000
+      internalID: 2703785964608036424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_58
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 36
+        width: 76
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a3b293ffd3283d0800000000000000
+      internalID: -3205931818349282782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_59
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 39
+        width: 83
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61196fd5db3e9a950800000000000000
+      internalID: 6460945542904451350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_60
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 41
+        width: 77
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fabcf1df14735a70800000000000000
+      internalID: 8814516575710001910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_61
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 34
+        width: 77
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ae27239f5012d00800000000000000
+      internalID: 946043964575902213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_62
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 34
+        width: 85
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46290154319734620800000000000000
+      internalID: 2757180520550928996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_204_63
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 28
+        width: 94
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca960a92e46f798e0800000000000000
+      internalID: -1686608719860700756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      atlas_204_0: 1953031744771552708
+      atlas_204_1: -771301131654184293
+      atlas_204_10: -6610557694846907643
+      atlas_204_11: 2060553229838267202
+      atlas_204_12: 157994296440209947
+      atlas_204_13: -8259801585728197907
+      atlas_204_14: 5351026905143754883
+      atlas_204_15: 8085362317918512092
+      atlas_204_16: -7634869565487825998
+      atlas_204_17: 1919603485144445693
+      atlas_204_18: -8955963264743146115
+      atlas_204_19: -2662936159241242977
+      atlas_204_2: -6290193730880074579
+      atlas_204_20: 8696408156167834341
+      atlas_204_21: 2084099579924822944
+      atlas_204_22: 7459213105642005989
+      atlas_204_23: 3050839022208655646
+      atlas_204_24: 7819428674098149535
+      atlas_204_25: 1720411250227009267
+      atlas_204_26: -2652094655554435770
+      atlas_204_27: 1156555305798222669
+      atlas_204_28: 509706843983412749
+      atlas_204_29: 9013841339469101108
+      atlas_204_3: 2841729459060563232
+      atlas_204_30: -4474988155739487735
+      atlas_204_31: -7028053131477645712
+      atlas_204_32: -2590347723796686638
+      atlas_204_33: 2315597343718575220
+      atlas_204_34: 7906120287411873764
+      atlas_204_35: 3201574961894133437
+      atlas_204_36: 7663785867703948382
+      atlas_204_37: -1603732406234642980
+      atlas_204_38: -5931473479695748635
+      atlas_204_39: -8712084023729010121
+      atlas_204_4: -2814853817636958698
+      atlas_204_40: 1166156157180812691
+      atlas_204_41: -2151016424084356762
+      atlas_204_42: 8147618605479913874
+      atlas_204_43: 5189861166599990657
+      atlas_204_44: -8197080318600874505
+      atlas_204_45: 3877054180970804941
+      atlas_204_46: -6094102415543883522
+      atlas_204_47: -969698389386222373
+      atlas_204_48: 647132066363475578
+      atlas_204_49: 557022684311957186
+      atlas_204_5: -1075448895932509274
+      atlas_204_50: -3132968763282847479
+      atlas_204_51: 5294329302388112973
+      atlas_204_52: -6579088112701407512
+      atlas_204_53: -9055423358001725007
+      atlas_204_54: 306348737540470556
+      atlas_204_55: -5743504649821018651
+      atlas_204_56: 6635005352042438443
+      atlas_204_57: 2703785964608036424
+      atlas_204_58: -3205931818349282782
+      atlas_204_59: 6460945542904451350
+      atlas_204_6: -562931273053770226
+      atlas_204_60: 8814516575710001910
+      atlas_204_61: 946043964575902213
+      atlas_204_62: 2757180520550928996
+      atlas_204_63: -1686608719860700756
+      atlas_204_7: 6577814229816313301
+      atlas_204_8: -2806526093577724839
+      atlas_204_9: -2431936310865285532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
