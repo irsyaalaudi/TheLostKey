@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 2d1f4837a63c74dd9993e5f1d2793629
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 249051741248996896
+    second: UIMainMenu_0
+  - first:
+      213: -867066630202920472
+    second: UIMainMenu_1
+  - first:
+      213: 6675653062949450361
+    second: UIMainMenu_2
+  - first:
+      213: 5003275082619725306
+    second: UIMainMenu_3
+  - first:
+      213: 1277743799024501455
+    second: UIMainMenu_4
+  - first:
+      213: 5042666421717650263
+    second: UIMainMenu_5
+  - first:
+      213: 2805926719875573536
+    second: UIMainMenu_6
+  - first:
+      213: 8955195505460750672
+    second: UIMainMenu_7
+  - first:
+      213: 2076471728958094076
+    second: UIMainMenu_8
+  - first:
+      213: 4632541483348743089
+    second: UIMainMenu_9
+  - first:
+      213: -6613680451574402163
+    second: UIMainMenu_10
+  - first:
+      213: -3895828734656748090
+    second: UIMainMenu_11
+  - first:
+      213: 379935199189022850
+    second: UIMainMenu_12
+  - first:
+      213: -6706153517581624309
+    second: UIMainMenu_13
+  - first:
+      213: -4154517334542767870
+    second: UIMainMenu_14
+  - first:
+      213: -2393840917610716476
+    second: UIMainMenu_15
+  - first:
+      213: 7885147899541641842
+    second: UIMainMenu_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UIMainMenu_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 614
+        width: 520
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026c6d73d3fc47300800000000000000
+      internalID: 249051741248996896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_1
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 638
+        width: 193
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1f8266e7f87f3f0800000000000000
+      internalID: -867066630202920472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_2
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 638
+        width: 200
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972b9d4771fa4ac50800000000000000
+      internalID: 6675653062949450361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_3
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 638
+        width: 194
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5ac1ddd243f6540800000000000000
+      internalID: 5003275082619725306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_4
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 472
+        width: 234
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc240d627357bb110800000000000000
+      internalID: 1277743799024501455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_5
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 473
+        width: 234
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b4543b4662bf540800000000000000
+      internalID: 5042666421717650263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_6
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 472
+        width: 234
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027e5fb3c77a0f620800000000000000
+      internalID: 2805926719875573536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_7
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 203
+        width: 506
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059a9259dde374c70800000000000000
+      internalID: 8955195505460750672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_8
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 281
+        width: 234
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa30be290c11dc10800000000000000
+      internalID: 2076471728958094076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 283
+        width: 233
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b353425fe71a4040800000000000000
+      internalID: 4632541483348743089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 283
+        width: 235
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8376f98bac7734a0800000000000000
+      internalID: -6613680451574402163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_11
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 59
+        width: 234
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c56605286c3fe9c0800000000000000
+      internalID: -3895828734656748090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 60
+        width: 234
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2883459fc0dc54500800000000000000
+      internalID: 379935199189022850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_13
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 59
+        width: 235
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c9f4f08e4fee2a0800000000000000
+      internalID: -6706153517581624309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_14
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 48
+        width: 126
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209206dee703856c0800000000000000
+      internalID: -4154517334542767870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_15
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 48
+        width: 123
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2a4095e5e57ced0800000000000000
+      internalID: -2393840917610716476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIMainMenu_16
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 48
+        width: 138
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ad891cc3cad6d60800000000000000
+      internalID: 7885147899541641842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UIMainMenu_0: 249051741248996896
+      UIMainMenu_1: -867066630202920472
+      UIMainMenu_10: -6613680451574402163
+      UIMainMenu_11: -3895828734656748090
+      UIMainMenu_12: 379935199189022850
+      UIMainMenu_13: -6706153517581624309
+      UIMainMenu_14: -4154517334542767870
+      UIMainMenu_15: -2393840917610716476
+      UIMainMenu_16: 7885147899541641842
+      UIMainMenu_2: 6675653062949450361
+      UIMainMenu_3: 5003275082619725306
+      UIMainMenu_4: 1277743799024501455
+      UIMainMenu_5: 5042666421717650263
+      UIMainMenu_6: 2805926719875573536
+      UIMainMenu_7: 8955195505460750672
+      UIMainMenu_8: 2076471728958094076
+      UIMainMenu_9: 4632541483348743089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
