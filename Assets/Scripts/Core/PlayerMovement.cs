@@ -10,22 +10,31 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 movement;
 
+    private SpriteRenderer spriteRenderer;
+    private Animator animator;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
 
         if (rb == null)
-        {
             Debug.LogError("Rigidbody2D belum dipasang pada Player!");
-        }
+
+        if (spriteRenderer == null)
+            Debug.LogError("SpriteRenderer belum dipasang pada Player!");
+
+        if (animator == null)
+            Debug.LogError("Animator belum dipasang pada Player!");
     }
 
     private void Update()
     {
-        // Membaca input dari keyboard menggunakan New Input System
         movement = Vector2.zero;
 
-        if (Keyboard.current == null) return;
+        if (Keyboard.current == null)
+            return;
 
         // Atas: W atau Arrow Up
         if (Keyboard.current.wKey.isPressed ||
@@ -47,15 +56,33 @@ public class PlayerMovement : MonoBehaviour
             Keyboard.current.rightArrowKey.isPressed)
             movement.x += 1;
 
-        // Menyamakan kecepatan gerakan diagonal
+        // Normalisasi agar kecepatan diagonal konsisten
         movement = movement.normalized;
+
+        // Mirror sprite untuk arah kiri dan kanan
+        if (spriteRenderer != null)
+        {
+            if (movement.x > 0)
+                spriteRenderer.flipX = false;
+            else if (movement.x < 0)
+                spriteRenderer.flipX = true;
+        }
+
+        // Hubungkan movement dengan Animator
+        if (animator != null)
+        {
+            animator.SetFloat("MoveX", movement.x);
+            animator.SetFloat("MoveY", movement.y);
+            animator.SetBool("IsMoving", movement != Vector2.zero);
+        }
     }
 
     private void FixedUpdate()
     {
-        if (rb == null) return;
+        if (rb == null)
+            return;
 
-        // Menggerakkan player
+        // Gerakan Player
         rb.linearVelocity = movement * moveSpeed;
     }
 }
